@@ -1,3 +1,3 @@
-### Raspi Git Configuration 
-* [[Raspi configuration for remote repos]]
+### Raspi Git Setup 
 * [[OSX configuration for remote repos]]
+* [[Raspi configuration for remote repos]]
