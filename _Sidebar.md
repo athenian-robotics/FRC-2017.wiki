@@ -2,6 +2,6 @@
 * [[OSX configuration for remote repos]]
 * [[Raspi configuration for remote repos]]
 
-### SSH Configuration
-* [[OSX SSH config file]]
+### SSH Setup
+* [[SSH Configuration]]
 * [[Using SSH without a password]]
