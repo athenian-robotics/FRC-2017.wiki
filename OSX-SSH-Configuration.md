@@ -1,4 +1,11 @@
-Your *~/.ssh/config* should contain:
+Create a *~/.ssh/config* file and set its permissions:
+
+```bash
+$ touch ~/.ssh/config
+$ sudo chmod 400 ~/.ssh/config
+```
+
+Add these entries to the file:
 
 ```
 Host camera-gear camera-gear.local
