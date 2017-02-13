@@ -3,5 +3,5 @@
 * [[Raspi configuration for remote repos]]
 
 ### SSH Setup
-* [[SSH Configuration]]
+* [[SSH configuration file]]
 * [[Using SSH without a password]]
