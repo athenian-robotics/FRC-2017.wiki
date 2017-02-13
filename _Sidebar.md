@@ -7,4 +7,5 @@
 * [[Raspi configuration for remote repos]]
 
 ### Program control
+* [[Makefile commands]]
 * [[Raspi boot scripts]]
