@@ -1,4 +1,4 @@
-### ~/git/FRC-2017/.git/config
+### Remote entries for ~/git/FRC-2017/.git/config
 ``` 
 [remote "origin"]
 	url = https://github.com/athenian-robotics/FRC-2017.git
@@ -17,7 +17,7 @@
 	fetch = +refs/heads/*:refs/remotes/lcd1/*
 ```
 
-### ~/git/common-robotics/.git/config 
+### Remote entries for ~/git/common-robotics/.git/config 
 ``` 
 [remote "origin"]
 	    url = https://github.com/athenian-robotics/common_robotics.git
@@ -36,7 +36,7 @@
         fetch = +refs/heads/*:refs/remotes/lcd1/*
 ```
 
-### ~/git/object-tracking/.git/config 
+### Remote entries for ~/git/object-tracking/.git/config 
 ``` 
 [remote "origin"]
 	url = https://github.com/athenian-robotics/object-tracking.git
