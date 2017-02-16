@@ -28,7 +28,7 @@
         fetch = +refs/heads/*:refs/remotes/camera-gear/*
 
 [remote "lidar-gear"]
-        url = pi@lidar-gear-left.local:/home/pi/git/common-robotics.git
+        url = pi@lidar-gear.local:/home/pi/git/common-robotics.git
         fetch = +refs/heads/*:refs/remotes/lidar-gear/*
 
 [remote "lcd1"]
