@@ -2,7 +2,7 @@ The following Makefile commands are available:
 
 | Command            | Description                      |
 |:-------------------|:---------------------------------|
-|`make github`       | Pulls from *common-robotics*, *FRC-2017* and *object-tracking* repos on github (must be connected to *TASGUEST*)|
+|`make github`       | Pulls from *common-robotics*, *FRC-2017*, *FRC-2017-robot* and *object-tracking* repos on github (must be connected to *TASGUEST*)|
 |`make robot`        | Pushes to the Raspis on the robot (must be connected to *turtlenet*) |
 |`make reboot`       | Reboots the Raspis on the robot (must be connected to *turtlenet*) |
 
