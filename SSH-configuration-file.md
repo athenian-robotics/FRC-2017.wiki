@@ -14,14 +14,8 @@ Host camera-gear camera-gear.local
   StrictHostKeyChecking no
   UserKnownHostsFile /dev/null
 
-Host lidar-gear-right lidar-gear-right.local
-  HostName lidar-gear-right.local
-  User pi
-  StrictHostKeyChecking no
-  UserKnownHostsFile /dev/null
-
-Host lidar-gear-left lidar-gear-left.local
-  HostName lidar-gear-left.local
+Host lidar-gear lidar-gear.local
+  HostName lidar-gear.local
   User pi
   StrictHostKeyChecking no
   UserKnownHostsFile /dev/null
