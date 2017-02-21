@@ -9,3 +9,7 @@
 ### Program control
 * [[Makefile commands]]
 * [[Raspi boot scripts]]
+
+### Nginx Setup
+* [[Nginx config file]]
+* [[Nginx admin]]
