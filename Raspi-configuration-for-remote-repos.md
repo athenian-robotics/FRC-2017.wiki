@@ -12,7 +12,7 @@ $ git init --bare ~/git/FRC-2017.git
 Edit *FRC-2017.git/hooks/post-receive* and put this into it: 
 
 ```bash
-#!/bin/sh
+#!/usr/bin/env sh
 git --work-tree=/home/pi/git/FRC-2017 --git-dir=/home/pi/git/FRC-2017.git checkout -f
 echo "*** Updated FRC-2017 ***" >&2
 ```
@@ -47,7 +47,7 @@ $ git init --bare ~/git/common-robotics.git
 Edit *common-robotics.git/hooks/post-receive* and put this into it: 
 
 ```bash
-#!/bin/sh
+#!/usr/bin/env sh
 git --work-tree=/home/pi/git/common-robotics --git-dir=/home/pi/git/common-robotics.git checkout -f
 echo "*** Updated common-robotics.git ***" >&2
 ```
@@ -84,7 +84,7 @@ $ git init --bare ~/git/object-tracking.git
 Edit *object-tracking.git/hooks/post-receive* and put this into it: 
 
 ```bash
-#!/bin/sh
+#!/usr/bin/env sh
 git --work-tree=/home/pi/git/object-tracking --git-dir=/home/pi/git/object-tracking.git checkout -f
 echo "*** Updated object-tracking.git ***" >&2
 ```
