@@ -7,5 +7,6 @@ The following Makefile commands are available:
 |`make robot`        | Pushes to the Raspis on the robot (must be connected to *852*) |
 |`make reboot`       | Reboots the Raspis on the robot (must be connected to *852*) |
 |`make shutdown`     | Shuts down the Raspis on the robot (must be connected to *852*) |
+|`make clear-pyc`    | Removes python cache files from python repos |
 
 Makefile commands can be combined, e.g., `make robot reboot`.
