@@ -8,6 +8,10 @@
 	url = pi@camera-gear.local:/home/pi/git/FRC-2017.git
 	fetch = +refs/heads/*:refs/remotes/camera-gear/*
 
+[remote "camera-rope"]
+	url = pi@camera-rope.local:/home/pi/git/FRC-2017.git
+	fetch = +refs/heads/*:refs/remotes/camera-rope/*
+
 [remote "lidar-gear"]
 	url = pi@lidar-gear.local:/home/pi/git/FRC-2017.git
 	fetch = +refs/heads/*:refs/remotes/lidar-gear/*
