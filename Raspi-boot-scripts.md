@@ -6,15 +6,15 @@ The startup script calls are added just before the call to `exit 0` and are exec
 exit 0
 ````
 
-* The startup scripts are found in *~pi/git/FRC-2017/boot*.
+* The startup scripts are found in *~pi/git/FRC-2017/boot*
 
-* The shell scripts are found in *~pi/git/FRC-2017/bin*. 
+* The shell scripts are found in *~pi/git/FRC-2017/bin*
 
 * All changes to scripts should be pushed to github and not done as a one-off 
 edit on a Raspi. The goal is to provision a Raspi with `git` and minimize the amount 
 of configuration on the Raspi. 
 
-* Shell script stdout and stderr are redirected to *~pi/git/FRC-2017/logs*.
+* Shell script stdout and stderr are redirected to *~pi/git/FRC-2017/logs*
 
 * Shell scripts running Python code using OpenCV need to first setup a *cv2* environment with:
 ```bash
