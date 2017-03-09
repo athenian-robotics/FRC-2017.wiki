@@ -8,7 +8,7 @@ of configuration on the Raspi.
 * Shell scripts are launched from */etc/rc.local* during startup.
 The shell script calls are added just before the call to `exit 0` and are executed as user *pi*:
 ````bash
-su - pi -c ~pi/git/FRC-2017/boot/camera-gear-startup.sh
+~pi/git/FRC-2017/boot/camera-gear-startup.sh
 
 exit 0
 ````
