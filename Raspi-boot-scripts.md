@@ -1,17 +1,20 @@
-* Shell scripts that run at boot time are found in *~pi/git/FRC-2017/bin*. 
-All changes to these scripts should be pushed to github and not done as a one-off 
-edit on the Raspi. The goal is to provision a Raspi with `git` and minimize the amount 
-of configuration on the Raspi. 
-
-* Shell script stdout and stderr are redirected to *~pi/git/FRC-2017/logs*.
-
-* Shell scripts are launched from */etc/rc.local* during startup.
-The shell script calls are added just before the call to `exit 0` and are executed as user *pi*:
+* Shell scripts are launched via a startup script in */etc/rc.local* during startup.
+The startup script calls are added just before the call to `exit 0` and are executed as user *pi*:
 ````bash
 ~pi/git/FRC-2017/boot/camera-gear-startup.sh
 
 exit 0
 ````
+
+* The startup scripts are found in *~pi/git/FRC-2017/boot*.
+
+* The shell scripts are found in *~pi/git/FRC-2017/bin*. 
+
+* All changes to scripts should be pushed to github and not done as a one-off 
+edit on a Raspi. The goal is to provision a Raspi with `git` and minimize the amount 
+of configuration on the Raspi. 
+
+* Shell script stdout and stderr are redirected to *~pi/git/FRC-2017/logs*.
 
 * Shell scripts running Python code using OpenCV need to first setup a *cv2* environment with:
 ```bash
